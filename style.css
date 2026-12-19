@@ -1,0 +1,77 @@
+/* HueFits public pages: home, privacy policy and account deletion. */
+:root {
+  --bg: #F7F5F2;
+  --card: #ffffff;
+  --text: #2A2730;
+  --muted: #5f6f70;
+  --brand: #8B5CF6;
+  --border: #d4e0df;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141317;
+    --card: #1E1C22;
+    --text: #F3F1EC;
+    --muted: #90aead;
+    --brand: #A78BFA;
+    --border: #2e5866;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+header img { width: 56px; height: 56px; border-radius: 13px; display: block; }
+header .name { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+header .tagline { color: var(--muted); font-size: 14px; }
+nav.lang { margin: 16px 0 24px; display: flex; gap: 8px; flex-wrap: wrap; }
+nav.lang a, a.button {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+section.lang {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 8px 24px 20px;
+  margin-bottom: 28px;
+}
+h1 { font-size: 26px; margin: 20px 0 4px; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+.updated { color: var(--muted); font-size: 14px; margin-top: 0; }
+a { color: var(--brand); }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+.box {
+  border-left: 4px solid var(--brand);
+  padding: 10px 16px;
+  margin: 16px 0;
+  background: var(--bg);
+  border-radius: 0 12px 12px 0;
+}
+footer { color: var(--muted); font-size: 14px; text-align: center; }
+footer a { color: var(--muted); }
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 20px 0 28px; }
+/* Official Google Play badge; the PNG has transparent padding, trimmed here. */
+.badge { display: block; line-height: 0; }
+.badge img { height: 84px; margin: -14px; }
+/* Apple allows its badge only once the app is on the App Store. */
+.soon {
+  display: inline-flex; flex-direction: column; justify-content: center;
+  width: 189px; height: 56px; padding: 0 16px; border-radius: 9px;
+  border: 1.5px dashed var(--muted); color: var(--muted); line-height: 1.2;
+}
+.soon span { font-size: 20px; font-weight: 700; }
+.soon small { font-size: 12px; }
