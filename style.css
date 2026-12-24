@@ -67,7 +67,8 @@ footer a { color: var(--muted); }
 /* Official Google Play badge; the PNG has transparent padding, trimmed here. */
 .badge { display: block; line-height: 0; }
 .badge img { height: 84px; margin: -14px; }
-/* Apple allows its badge only once the app is on the App Store. */
+/* Official App Store badge (SVG, no padding to trim). */
+.badge img.apple { height: 56px; margin: 0; }
 .soon {
   display: inline-flex; flex-direction: column; justify-content: center;
   width: 189px; height: 56px; padding: 0 16px; border-radius: 9px;
