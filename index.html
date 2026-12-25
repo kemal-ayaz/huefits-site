@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-tr="HueFits · Dolabın, kombinlerin">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
   <meta name="description" content="HueFits: photograph your clothes, see them on a mannequin and get outfits that match in color and suit the weather.">
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 <main>
@@ -14,13 +15,19 @@
     <img src="logo.png" alt="">
     <div>
       <div class="name">HueFits</div>
-      <div class="tagline">Your wardrobe, your outfits</div>
+      <div class="tagline"><span lang="en">Your wardrobe, your outfits</span><span lang="tr">Dolabın, kombinlerin</span></div>
     </div>
   </header>
 
+  <nav class="lang">
+    <a class="to-tr" href="#tr" data-set-lang="tr">Türkçe</a>
+    <a class="to-en" href="#en" data-set-lang="en">English</a>
+  </nav>
+
   <div class="stores">
-    <div class="soon"><span>Google Play</span><small>Coming soon · Yakında</small></div>
-    <a class="badge" href="https://apps.apple.com/app/id6850535968"><img class="apple" src="app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="soon"><span>Google Play</span><small><span lang="en">Coming soon</span><span lang="tr">Yakında</span></small></div>
+    <a class="badge" lang="en" href="https://apps.apple.com/app/id6850535968"><img class="apple" src="app-store-badge.svg" alt="Download on the App Store"></a>
+    <a class="badge" lang="tr" href="https://apps.apple.com/tr/app/id6850535968"><img class="apple" src="app-store-badge-tr.svg" alt="App Store'dan İndirin"></a>
   </div>
 
   <section class="lang" lang="en">
@@ -43,7 +50,7 @@
 
   <footer>
     <a href="mailto:support@huefits.app">support@huefits.app</a><br>
-    Weather data: MET Norway · Place names: GeoNames (CC BY 4.0)
+    <span lang="en">Weather data: MET Norway · Place names: GeoNames (CC BY 4.0)</span><span lang="tr">Hava verisi: MET Norway · Yer adları: GeoNames (CC BY 4.0)</span>
   </footer>
 </main>
 </body>

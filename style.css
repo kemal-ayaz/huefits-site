@@ -63,6 +63,11 @@ li { margin: 4px 0; }
 }
 footer { color: var(--muted); font-size: 14px; text-align: center; }
 footer a { color: var(--muted); }
+/* One language at a time (lang.js sets data-lang). */
+html[data-lang="en"] body [lang="tr"], html[data-lang="tr"] body [lang="en"],
+html[data-lang="en"] .to-en, html[data-lang="tr"] .to-tr,
+/* Without JavaScript: short labels in English only, the long texts in both. */
+html:not([data-lang]) span[lang="tr"], html:not([data-lang]) .badge[lang="tr"] { display: none; }
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 20px 0 28px; }
 /* Official Google Play badge; the PNG has transparent padding, trimmed here. */
 .badge { display: block; line-height: 0; }
@@ -74,5 +79,5 @@ footer a { color: var(--muted); }
   width: 189px; height: 56px; padding: 0 16px; border-radius: 9px;
   border: 1.5px dashed var(--muted); color: var(--muted); line-height: 1.2;
 }
-.soon span { font-size: 20px; font-weight: 700; }
+.soon > span { font-size: 20px; font-weight: 700; }
 .soon small { font-size: 12px; }
